@@ -31,4 +31,11 @@ Version 1.1. Initial execution of the preceding version was reported successful 
 
 ## Citation and licence
 
-Author: Nikos Archontas ([ORCID](https://orcid.org/0009-0003-5941-4291)). DOI pending. Licensed under the [MIT License](LICENSE).
+Author: Nikos Archontas ([ORCID](https://orcid.org/0009-0003-5941-4291)). DOI: https://doi.org/10.5281/zenodo.24894365. Licensed under the [MIT License](LICENSE).
+
+
+## Zenodo archive and academic citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24894365.svg)](https://doi.org/10.5281/zenodo.24894365)
+
+Archontas, N. (2026). *Regulatory Spectrum — Custom AI Governance Artefact for Single-Jurisdiction Analysis v1.1* (Version 1.1) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24894365
