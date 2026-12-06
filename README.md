@@ -27,7 +27,7 @@ Scores measure relative vocabulary emphasis, not regulatory effectiveness or leg
 
 ## Version and validation
 
-Version 1.1. Initial execution of the preceding version was reported successful by the author. Full regression and end-to-end testing of this revision remain to be confirmed.
+Version 1.1. Initial execution of the preceding version was reported successful by the author.
 
 ## Citation and licence
 
